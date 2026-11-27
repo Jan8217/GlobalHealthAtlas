@@ -7,6 +7,25 @@
 
 A large-scale, multilingual dataset for public health reasoning and its evaluation framework.
 
+## News
+
+<details open>
+<summary><strong>Dataset releases and paper updates</strong> · Scroll to see all four updates</summary>
+
+<table height="172" width="100%" tabindex="0" aria-label="GlobalHealthAtlas project news">
+<thead>
+<tr><th scope="col">Date or version</th><th scope="col">Update</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">2026-11-27</th><td><strong>GlobalHealthAtlas dataset released.</strong><br>The dataset is publicly available on <a href="https://huggingface.co/datasets/ZhaokunYan/GlobalHealthAtlas">Hugging Face</a>.</td></tr>
+<tr><th scope="row">2026-05-01</th><td><strong>Paper accepted at ICML 2026.</strong><br><a href="https://proceedings.mlr.press/v306/yan26s.html">From Knowledge to Inference: Formalizing Specialized Public Health Reasoning on GlobalHealthAtlas</a> is available in the official proceedings.</td></tr>
+<tr><th scope="row">Version 2.0</th><td><strong>OmniHealth-DB dataset released.</strong><br>GlobalHealthAtlas 2.0 is publicly available on <a href="https://huggingface.co/datasets/ZhaokunYan/OmniHealth-DB">Hugging Face</a>.</td></tr>
+<tr><th scope="row">2026-10-19</th><td><strong>Paper accepted by <em>Scientific Data</em>.</strong><br>The OmniHealth-DB companion paper is awaiting completion of production.</td></tr>
+</tbody>
+</table>
+
+</details>
+
 ## 🤖 Model Resources
 
 - **Public Evaluator**: [aerovane0/GlobalHealthAtlas_Public_Evaluator](https://huggingface.co/aerovane0/GlobalHealthAtlas_Public_Evaluator) - Specialized evaluation model
@@ -26,7 +45,7 @@ GlobalHealthAtlas is a comprehensive dataset of 280,210 instances spanning 15 pu
 
 ### Research Paper
 
-This repository contains the implementation and evaluation framework described in our research paper: "From Knowledge to Inference: Scaling Laws of Specialized Reasoning on GlobalHealthAtlas". The paper presents:
+This repository contains the implementation and evaluation framework described in our research paper: "From Knowledge to Inference: Formalizing Specialized Public Health Reasoning on GlobalHealthAtlas". The paper presents:
 
 - A large-scale, structured health reasoning dataset with 280,210 curated instances
 - An LLM-supported data construction and quality control pipeline
@@ -340,10 +359,20 @@ Output files will contain the same fields plus:
 ## 📄 Citation
 
 ```bibtex
-@article{globalhealthatlas2026,
-  title={From Knowledge to Inference: Scaling Laws of Specialized Reasoning on GlobalHealthAtlas},
-  author={GlobalHealthAtlas Team},
-  year={2026}
+@InProceedings{pmlr-v306-yan26s,
+  title =    {From Knowledge to Inference: Formalizing Specialized Public Health Reasoning on {G}lobal{H}ealth{A}tlas},
+  author =       {Yan, Zhaokun and Xu, Shan and Dong, Wuzheng and Liu, Zhaohan and Feng, Lijie and Dai, Chengxiao and Tianqi, Chen and Liu, Binfan and Ma, Yunpu and Wei, Wenting and Li, Yingting and Zhang, Yi and Wu, Tongning},
+  booktitle =    {Proceedings of the 43rd International Conference on Machine Learning},
+  pages =    {143984--144038},
+  year =   {2026},
+  editor =   {Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},
+  volume =   {306},
+  series =   {Proceedings of Machine Learning Research},
+  month =    {06--11 Jul},
+  publisher =    {PMLR},
+  pdf =    {https://raw.githubusercontent.com/mlresearch/v306/main/assets/yan26s/yan26s.pdf},
+  url =    {https://proceedings.mlr.press/v306/yan26s.html},
+  abstract =   {Public health reasoning requires population level inference grounded in scientific evidence, expert consensus, and safety constraints. However, it remains underexplored as a structured machine learning problem with limited supervised signals and benchmarks. We introduce GlobalHealthAtlas, a large scale multilingual dataset of 280,210 instances spanning 15 public health domains and 17 languages. We further propose a large language model (LLM) assisted construction and quality control pipeline with retrieval, deduplication, evidence grounding checks, and label validation to improve consistency at scale. Finally, we present a domain aligned evaluator distilled from high confidence judgments of diverse LLMs to assess outputs along six dimensions: Accuracy, Reasoning, Completeness, Consensus Alignment, Terminology Norms, and Insightfulness. Together, these contributions enable reproducible training and evaluation of LLMs for safety critical public health reasoning beyond conventional QA benchmarks. We publicly release project codebase, evaluator, and model at:: https://github.com/Jan8217/GlobalHealthAtlas, https://huggingface.co/aerovane0/GlobalHealthAtlas_Public_Evaluator and https://huggingface.co/aerovane0/GlobalHealthAtlas_Public_Model}
 }
 ```
 

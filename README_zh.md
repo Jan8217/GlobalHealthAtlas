@@ -5,6 +5,25 @@
 
 一个大规模、多语言的公共卫生推理数据集及其评估框架。
 
+## 新闻
+
+<details open>
+<summary><strong>数据集发布与论文录用</strong> · 滚动查看全部 4 条</summary>
+
+<table height="172" width="100%" tabindex="0" aria-label="GlobalHealthAtlas 项目新闻">
+<thead>
+<tr><th scope="col">日期或版本</th><th scope="col">动态</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">2026-11-27</th><td><strong>GlobalHealthAtlas 数据集公开发布。</strong><br><a href="https://huggingface.co/datasets/ZhaokunYan/GlobalHealthAtlas">在 Hugging Face 查看数据集</a></td></tr>
+<tr><th scope="row">2026-05-01</th><td><strong>GlobalHealthAtlas 论文获 ICML 2026 录用。</strong><br><a href="https://proceedings.mlr.press/v306/yan26s.html">From Knowledge to Inference: Formalizing Specialized Public Health Reasoning on GlobalHealthAtlas</a>已收入正式会议录。</td></tr>
+<tr><th scope="row">2.0 版</th><td><strong>OmniHealth-DB 数据集公开发布。</strong><br><a href="https://huggingface.co/datasets/ZhaokunYan/OmniHealth-DB">在 Hugging Face 查看 GlobalHealthAtlas 2.0</a></td></tr>
+<tr><th scope="row">2026-10-19</th><td><strong>OmniHealth-DB 配套论文获 <em>Scientific Data</em> 录用。</strong><br>正在等待期刊完成出版制作。</td></tr>
+</tbody>
+</table>
+
+</details>
+
 ## 🤖 模型资源
 
 - **Public Evaluator**: [aerovane0/GlobalHealthAtlas_Public_Evaluator](https://huggingface.co/aerovane0/GlobalHealthAtlas_Public_Evaluator) - 专用评估模型
@@ -44,7 +63,7 @@ GlobalHealthAtlas 是一个综合性的数据集，包含 280,210 个实例，�
 
 ### 研究论文
 
-此仓库包含了我们研究论文《From Knowledge to Inference: Scaling Laws of Specialized Reasoning on GlobalHealthAtlas》中描述的实现和评估框架。该论文展示了：
+此仓库包含了我们研究论文《From Knowledge to Inference: Formalizing Specialized Public Health Reasoning on GlobalHealthAtlas》中描述的实现和评估框架。该论文展示了：
 
 - 一个包含 280,210 个精选实例的大规模结构化健康推理数据集
 - 一个支持 LLM 的数据构建和质量控制流水线
@@ -345,10 +364,20 @@ python merge_weights.py
 ## 📄 引用
 
 ```bibtex
-@article{globalhealthatlas2026,
-  title={From Knowledge to Inference: Scaling Laws of Specialized Reasoning on GlobalHealthAtlas},
-  author={GlobalHealthAtlas Team},
-  year={2026}
+@InProceedings{pmlr-v306-yan26s,
+  title =    {From Knowledge to Inference: Formalizing Specialized Public Health Reasoning on {G}lobal{H}ealth{A}tlas},
+  author =       {Yan, Zhaokun and Xu, Shan and Dong, Wuzheng and Liu, Zhaohan and Feng, Lijie and Dai, Chengxiao and Tianqi, Chen and Liu, Binfan and Ma, Yunpu and Wei, Wenting and Li, Yingting and Zhang, Yi and Wu, Tongning},
+  booktitle =    {Proceedings of the 43rd International Conference on Machine Learning},
+  pages =    {143984--144038},
+  year =   {2026},
+  editor =   {Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},
+  volume =   {306},
+  series =   {Proceedings of Machine Learning Research},
+  month =    {06--11 Jul},
+  publisher =    {PMLR},
+  pdf =    {https://raw.githubusercontent.com/mlresearch/v306/main/assets/yan26s/yan26s.pdf},
+  url =    {https://proceedings.mlr.press/v306/yan26s.html},
+  abstract =   {Public health reasoning requires population level inference grounded in scientific evidence, expert consensus, and safety constraints. However, it remains underexplored as a structured machine learning problem with limited supervised signals and benchmarks. We introduce GlobalHealthAtlas, a large scale multilingual dataset of 280,210 instances spanning 15 public health domains and 17 languages. We further propose a large language model (LLM) assisted construction and quality control pipeline with retrieval, deduplication, evidence grounding checks, and label validation to improve consistency at scale. Finally, we present a domain aligned evaluator distilled from high confidence judgments of diverse LLMs to assess outputs along six dimensions: Accuracy, Reasoning, Completeness, Consensus Alignment, Terminology Norms, and Insightfulness. Together, these contributions enable reproducible training and evaluation of LLMs for safety critical public health reasoning beyond conventional QA benchmarks. We publicly release project codebase, evaluator, and model at:: https://github.com/Jan8217/GlobalHealthAtlas, https://huggingface.co/aerovane0/GlobalHealthAtlas_Public_Evaluator and https://huggingface.co/aerovane0/GlobalHealthAtlas_Public_Model}
 }
 ```
 
