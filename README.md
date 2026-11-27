@@ -7,24 +7,10 @@
 
 A large-scale, multilingual dataset for public health reasoning and its evaluation framework.
 
-## News
+## 📣 Updates
 
-<details open>
-<summary><strong>Dataset releases and paper updates</strong> · Scroll to see all four updates</summary>
-
-<table height="172" width="100%" tabindex="0" aria-label="GlobalHealthAtlas project news">
-<thead>
-<tr><th scope="col">Date or version</th><th scope="col">Update</th></tr>
-</thead>
-<tbody>
-<tr><th scope="row">2026-11-27</th><td><strong>GlobalHealthAtlas dataset released.</strong><br>The dataset is publicly available on <a href="https://huggingface.co/datasets/ZhaokunYan/GlobalHealthAtlas">Hugging Face</a>.</td></tr>
-<tr><th scope="row">2026-05-01</th><td><strong>Paper accepted at ICML 2026.</strong><br><a href="https://proceedings.mlr.press/v306/yan26s.html">From Knowledge to Inference: Formalizing Specialized Public Health Reasoning on GlobalHealthAtlas</a> is available in the official proceedings.</td></tr>
-<tr><th scope="row">Version 2.0</th><td><strong>OmniHealth-DB dataset released.</strong><br>GlobalHealthAtlas 2.0 is publicly available on <a href="https://huggingface.co/datasets/ZhaokunYan/OmniHealth-DB">Hugging Face</a>.</td></tr>
-<tr><th scope="row">2026-10-19</th><td><strong>Paper accepted by <em>Scientific Data</em>.</strong><br>The OmniHealth-DB companion paper is awaiting completion of production.</td></tr>
-</tbody>
-</table>
-
-</details>
+- **[2026.11.27]** 🔥 We released the [GlobalHealthAtlas dataset](https://huggingface.co/datasets/ZhaokunYan/GlobalHealthAtlas) on Hugging Face.
+- **[2026.05.01]** 🔥 Our [GlobalHealthAtlas paper](https://proceedings.mlr.press/v306/yan26s.html) was accepted at **ICML 2026**.
 
 ## 🤖 Model Resources
 

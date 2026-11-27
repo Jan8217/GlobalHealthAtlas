@@ -5,24 +5,10 @@
 
 一个大规模、多语言的公共卫生推理数据集及其评估框架。
 
-## 新闻
+## 📣 更新动态
 
-<details open>
-<summary><strong>数据集发布与论文录用</strong> · 滚动查看全部 4 条</summary>
-
-<table height="172" width="100%" tabindex="0" aria-label="GlobalHealthAtlas 项目新闻">
-<thead>
-<tr><th scope="col">日期或版本</th><th scope="col">动态</th></tr>
-</thead>
-<tbody>
-<tr><th scope="row">2026-11-27</th><td><strong>GlobalHealthAtlas 数据集公开发布。</strong><br><a href="https://huggingface.co/datasets/ZhaokunYan/GlobalHealthAtlas">在 Hugging Face 查看数据集</a></td></tr>
-<tr><th scope="row">2026-05-01</th><td><strong>GlobalHealthAtlas 论文获 ICML 2026 录用。</strong><br><a href="https://proceedings.mlr.press/v306/yan26s.html">From Knowledge to Inference: Formalizing Specialized Public Health Reasoning on GlobalHealthAtlas</a>已收入正式会议录。</td></tr>
-<tr><th scope="row">2.0 版</th><td><strong>OmniHealth-DB 数据集公开发布。</strong><br><a href="https://huggingface.co/datasets/ZhaokunYan/OmniHealth-DB">在 Hugging Face 查看 GlobalHealthAtlas 2.0</a></td></tr>
-<tr><th scope="row">2026-10-19</th><td><strong>OmniHealth-DB 配套论文获 <em>Scientific Data</em> 录用。</strong><br>正在等待期刊完成出版制作。</td></tr>
-</tbody>
-</table>
-
-</details>
+- **[2026.11.27]** 🔥 [GlobalHealthAtlas 数据集](https://huggingface.co/datasets/ZhaokunYan/GlobalHealthAtlas)已在 Hugging Face 公开发布。
+- **[2026.05.01]** 🔥 [GlobalHealthAtlas 论文](https://proceedings.mlr.press/v306/yan26s.html)获 **ICML 2026** 录用。
 
 ## 🤖 模型资源
 
