@@ -10,7 +10,7 @@ A large-scale, multilingual dataset for public health reasoning and its evaluati
 ## 📣 Updates
 
 - **[2026.11.27]** 🔥 We released the [GlobalHealthAtlas dataset](https://huggingface.co/datasets/ZhaokunYan/GlobalHealthAtlas) on Hugging Face.
-- **[2026.05.01]** 🔥 Our [GlobalHealthAtlas paper](https://proceedings.mlr.press/v306/yan26s.html) was accepted at **ICML 2026**.
+- **[2026.05.01]** 🔥 Our [GlobalHealthAtlas paper](https://arxiv.org/abs/2602.00491) was accepted at **ICML 2026**.
 
 ## 🤖 Model Resources
 
