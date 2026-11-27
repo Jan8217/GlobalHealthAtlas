@@ -32,6 +32,10 @@
 ### 实验结果
 该论文展示了即使最先进的 LLM 在鲁棒公共卫生推理方面也存在显著局限性，特别是在现实扰动和跨语言环境中。我们的评估框架显示出与参考判断的卓越一致性（ICC = 0.9735）和相比通用评估器的稳定性。
 
+[![不同难度与微调数据比例下三个 Qwen3 模型的评分对比](assets/figures/fine-tuning-by-difficulty.png)](assets/figures/fine-tuning-by-difficulty.png)
+
+**图 2 · 不同难度下的微调结果。** 对比 Qwen3-4B、Qwen3-8B 和 Qwen3-14B 在不同题目难度及微调数据比例下的 GlobalHealthAtlas 评分。
+
 ### 研究影响
 这项工作有助于在安全关键领域中为现实世界决策开发可靠的大型语言模型，为推进领域对齐推理数据集和评估方法建立了一个原则性基础。
 
@@ -46,6 +50,16 @@ GlobalHealthAtlas 是一个综合性的数据集，包含 280,210 个实例，�
 - **语言**: 17 种（包括英语、中文、西班牙语等）
 - **问题类型**: 问答（138,267）和单选（141,943）
 - **难度级别**: A (26.26%), B (69.33%), C (4.41%)
+
+[![GlobalHealthAtlas 数据集的公共卫生领域分布与语言分布](assets/figures/dataset-distribution.png)](assets/figures/dataset-distribution.png)
+
+**图 1 · 数据集构成。** 左图为公共卫生领域分布，右图为语言分布。[ICML 2026 论文](https://proceedings.mlr.press/v306/yan26s.html)
+
+### 数据集构建流程
+
+[![GlobalHealthAtlas 从源文献处理、构建问答到质检和人工审核的数据流程](assets/figures/processing-pipeline.png)](assets/figures/processing-pipeline.png)
+
+**图 4 · 数据集构建流程。** 图中展示了文献处理、问答构建、质量检查、人工审核和数据划分。 图中划分对应论文实验，Hugging Face 公开版以合并文件发布。
 
 ### 研究论文
 

@@ -29,6 +29,16 @@ GlobalHealthAtlas is a comprehensive dataset of 280,210 instances spanning 15 pu
 - **Question Types**: QA (138,267) and Single-Choice (141,943)
 - **Difficulty Levels**: A (26.26%), B (69.33%), C (4.41%)
 
+[![Two charts showing the distribution of public-health domains and languages in GlobalHealthAtlas](assets/figures/dataset-distribution.png)](assets/figures/dataset-distribution.png)
+
+**Figure 1. Dataset composition.** The left panel shows the distribution across public-health domains, and the right panel shows the language distribution. [ICML 2026 paper](https://proceedings.mlr.press/v306/yan26s.html)
+
+### Data construction pipeline
+
+[![GlobalHealthAtlas data construction workflow from source documents through quality checks and human review](assets/figures/processing-pipeline.png)](assets/figures/processing-pipeline.png)
+
+**Figure 4. Data construction pipeline.** The workflow covers document processing, question and answer construction, quality checks, human review, and data splits. The figure shows the study splits. The public Hugging Face release is distributed as one merged file.
+
 ### Research Paper
 
 This repository contains the implementation and evaluation framework described in our research paper: "From Knowledge to Inference: Formalizing Specialized Public Health Reasoning on GlobalHealthAtlas". The paper presents:
@@ -39,6 +49,12 @@ This repository contains the implementation and evaluation framework described i
 - Comprehensive experiments showing reasoning blind spots in current LLMs
 
 The paper highlights that unlike individual diagnosis or closed-form scientific reasoning, public health poses uniquely challenging reasoning settings for LLMs, requiring population-level inference grounded in scientific evidence, expert consensus, and safety constraints. Yet, it remains underexplored as a structured machine learning problem, leaving LLMs without suitable training signals or reliable benchmarks in this safety-critical domain.
+
+### Fine-tuning results
+
+[![Three panels comparing Qwen3 model scores by difficulty and fine-tuning data fraction](assets/figures/fine-tuning-by-difficulty.png)](assets/figures/fine-tuning-by-difficulty.png)
+
+**Figure 2. Fine-tuning results by difficulty.** The paper compares GlobalHealthAtlas scores for Qwen3-4B, Qwen3-8B, and Qwen3-14B across question difficulty levels and fine-tuning data fractions.
 
 ## 🏗️ Project Structure
 
